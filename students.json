@@ -1,0 +1,29 @@
+[
+    {
+        "roll": "101",
+        "name": "Raj Sharma",
+        "course": "MCA",
+        "sem": "2nd",
+        "marks": 90.0,
+        "grade": "A+",
+        "result": "Pass"
+    },
+    {
+        "roll": "102",
+        "name": "Neha Gupta",
+        "course": "BCA",
+        "sem": "1st",
+        "marks": 85.0,
+        "grade": "A",
+        "result": "Pass"
+    },
+    {
+        "roll": "103",
+        "name": "Sonu Yadav",
+        "course": "CA",
+        "sem": "2nd",
+        "marks": 90.0,
+        "grade": "A+",
+        "result": "Pass"
+    }
+]
